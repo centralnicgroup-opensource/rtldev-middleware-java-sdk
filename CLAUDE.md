@@ -63,7 +63,7 @@ pnpm run test-demo                # demo App against OT&E — needs credentials
 - **Supply chain:** `minimumReleaseAge: 1440` in `pnpm-workspace.yaml` is enforced
   workspace-wide — wait out a red build rather than lowering it.
 - **Devcontainer:** the frame is in `.devcontainer/`; the shared behaviour comes from the
-  `devbase` devcontainer Feature (`devbase:2`), JDK 25 and Maven from the `java` Feature.
+  `devbase` devcontainer Feature (`devbase:3`), JDK 25 and Maven from the `java` Feature.
   Never fork devbase's scripts here.
 - **Runtime version policy:** Java target from `maven.compiler.release` in `pom.xml`; Node
   `engines` and `devEngines.packageManager` (pnpm `^11.0.0`) in `package.json` cover the
